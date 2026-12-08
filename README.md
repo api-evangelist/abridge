@@ -100,7 +100,9 @@ Published request limits.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.abridge.com/)
+- [Getting started](https://www.abridge.com/platform/assistant-for-clinicians/get-started)
 - [Support](https://support.abridge.com/)
+- [Changelog](https://www.abridge.com/whats-new)
 - [Blog](https://www.abridge.com/blog)
 - [Terms of service](https://www.abridge.com/terms)
 - [Privacy policy](https://www.abridge.com/privacy)
@@ -109,7 +111,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 18.0** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 18.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -149,6 +151,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 13.2** — Health
 
